@@ -1,0 +1,4 @@
+BOUNTY: "World's Worst Alarm Clock: Wake the Cat" e1 BARU
+- slug: u-kiencx-world-s-worst-alarm-clock-wake-the-cat-9ad66ac3
+- deadline: 2026-12-19T21:55Z, gratis, repo_url required (GitHub-backed)
+- Entry: satu gambar alarm clock paling tidak berguna berusaha membangunkan kucing oranye super ngantuk. TANPA teks/caption/tulisan apa pun di gambar. Karakter orisinal. Joke visual harus terbaca instan dalam 1 detik.
